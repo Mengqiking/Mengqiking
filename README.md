@@ -16,6 +16,10 @@
 
 “运动后的那一晚，睡得更久吗？” 这个浏览器端规则 Agent 用模拟记录把运动日和次日起床日配对。点开回答可以核对两组各有多少晚、缺失了哪些数据，再跳回具体的运动或睡眠记录。[直接体验](https://mengqiking.github.io/health-sync-demo/#agent) · [项目源码](https://github.com/Mengqiking/health-sync-demo)
 
+### 四国军棋复盘室
+
+站在南家的位置看，东家前排这枚棋可能是什么？在这盘 24 手的合成教学谱里，它在第 2 手沿铁路换线，候选身份随之收敛为工兵。可以退回上一手核对当时的线索，也可以切到东家，看同一枚棋在两个座位眼里有什么不同。[打开教学棋谱](https://mengqiking.github.io/junqi-replay-demo/) · [展示版源码](https://github.com/Mengqiking/junqi-replay-demo)
+
 ## 工具与笔记
 
 - **LLM API Benchmark** · 采集流式首 token 延迟与缓存指标，并保留逐请求记录。离线示例可复现 HTTP 200 但没有有效输出的情况。[采集工具与离线示例](https://github.com/Mengqiking/llm-api-benchmark)
