@@ -4,9 +4,9 @@
 
 ## 代表项目
 
-### LLM API Benchmark
+### LLM Eval Report · 模型接口评测报告
 
-比较模型接口的首 token 延迟（TTFT）和缓存命中率。遇到 HTTP 200 却没有有效输出的流式请求，报告会把 TTFT 记为缺失。仓库自带离线样例，运行 `python scripts/demo.py` 就能把报告里的数字对回逐请求记录。[源码与离线示例](https://github.com/Mengqiking/llm-api-benchmark)
+同一批请求，为什么常规模式得 72.4 分，快速模式反而得 78.9 分？这份从模型评测系统整理出来的公开演示保留了原有五维评分逻辑。用三份合成报告对照，可以沿着每项得分查看样本，核对跳过缓存评测后其他指标的权重怎样变化。[在线比较报告](https://mengqiking.github.io/llm-eval-report/) · [评分源码与本地复现](https://github.com/Mengqiking/llm-eval-report)
 
 ### Agent Workspace Timeline
 
@@ -18,5 +18,6 @@
 
 ## 工具与笔记
 
+- **LLM API Benchmark** · 采集流式首 token 延迟与缓存指标，并保留逐请求记录。离线示例可复现 HTTP 200 但没有有效输出的情况。[采集工具与离线示例](https://github.com/Mengqiking/llm-api-benchmark)
 - **Agent Skills** · 我把重复用到的 API 接入核对、评测报告整理和文件外发前检查写成了可分别安装的工作流。[工作流目录](https://github.com/Mengqiking/agent-skills)
 - **情境词汇视频** · 从词表生成带旁白和逐词高亮的视频。给目标词单独降速后，按实际音轨重新对齐字幕。[制作工具](https://github.com/Mengqiking/vocab-video-skill)
